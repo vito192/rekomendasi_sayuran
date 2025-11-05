@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekomendasi Sayuran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">SayurSehat.id</h1>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="rekomendasi.html">Rekomendasi</a></li>
+        <li><a href="kategori.html">Kategori</a></li>
+        <li><a href="tips.html">Tips Sehat</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Temukan Sayuran Terbaik untuk Hidup Sehatmu!</h2>
+      <p>Website ini membantu kamu memilih sayur sesuai kebutuhan nutrisi dan kesehatan.</p>
+      <a href="rekomendasi.html" class="btn">Mulai Rekomendasi</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/Gambar-Sayur.png" alt="Gambar sayuran segar">
+    </div>
+  </section>
+  
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Temukan Sayuran Segar dan Bergizi!</h2>
+    <p>Menjaga kesehatan dimulai dari makanan alami yang bergizi.</p>
+  </section>
+
+  <!-- REKOMENDASI SAYURAN -->
+    <div class="card-container"> 
+        <div class="card">
+            <img src="Images/wortel.jpg" alt="Wortel">
+            <h2>Wortel</h2>
+            <p>Wortel tinggi beta-karoten, bagus untuk kesehatan mata dan kulit.</p>
+        </div>
+     
+        
+        <div class="card">
+            <img src="Images/tomat.jpg" alt="Tomat">
+            <h2>Tomat</h2>
+            <p>Tomat kaya antioksidan seperti likopen, mencegah penyakit jantung.</p>
+        </div>
+
+        <div class="card">
+            <img src="Images/bayam.jpg" alt="Bayam">
+            <h2>Bayam</h2>
+            <p>Bayam kaya zat besi dan vitamin K, baik untuk menjaga kesehatan darah dan tulang.</p>
+        </div>
+      
+        <div class="card">
+            <img src="Images/brocoli.jpg" alt="Brokoli">
+            <h2>Brokoli</h2>
+            <p>Brokoli kaya serat dan vitamin C, membantu meningkatkan daya tahan tubuh.</p>
+        </div>
+
+        <div class="card">
+            <img src="Images/kangkung.jpg" alt="Kangkung">
+            <h2>Kangkung</h2>
+            <p>Kangkung mengandung magnesium dan serat yang baik untuk pencernaan.</p>
+        </div>
+
+        <div class="card">
+            <img src="Images/timun.jpg" alt="Timun">
+            <h2>Timun</h2>
+            <p>Timun mengandung banyak air dan vitamin C, membantu menjaga hidrasi serta kesehatan kulit.</p>
+        </div>
+
+        <div class="card">
+            <img src="Images/kubis.jpg" alt="Kubis">
+            <h2>Kubis</h2>
+            <p>Kubis memiliki antioksidan tinggi yang membantu menjaga kesehatan kulit.</p>
+        </div>
+
+        <div class="card">
+          <img src="Images/sawi.jpg" alt="Sawi">
+          <h2>Sawi</h2>
+          <p>Sawi mengandung vitamin A dan C yang baik untuk imunitas dan kesehatan kulit.</p>
+        </div>
+
+        <div class="card">
+          <img src="Images/terong.jpg" alt="Terong">
+          <h2>Terong</h2>
+          <p>Terong mengandung serat dan antioksidan yang membantu menurunkan kolesterol.</p>
+        </div>
+    </div>    
+    </main>
+
+    <button onclick="checkout()">Checkout</button>
+
+<div id="formContainer" style="display:none;">
+  <h3>Isi Data Anda</h3>
+  <form id="orderForm">
+    <input type="text" id="nama" placeholder="Nama lengkap" required><br><br>
+    <input type="text" id="alamat" placeholder="Alamat lengkap" required><br><br>
+    <input type="text" id="nohp" placeholder="Nomor HP" required><br><br>
+    <textarea id="catatan" placeholder="Catatan (opsional)"></textarea><br><br>
+    <button type="button" onclick="kirimOrder()">Kirim Pesanan</button>
+  </form>
+</div>
+<p id="keranjangList"></p>
+    
+    
+    <footer>
+        <p>&copy; 2025 Rekomendasi Sayuran. Vito Latif Mahendra</p>
+    </footer> 
+<script src="script.js"></script>
+</body>
+</html>
